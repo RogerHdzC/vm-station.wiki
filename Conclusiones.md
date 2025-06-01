@@ -1,9 +1,3 @@
-
----
-
-## 📝 Conclusiones
-
-```markdown
 # Conclusiones
 
 1. **Rendimiento Local vs AWS**  
