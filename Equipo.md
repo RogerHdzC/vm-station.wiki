@@ -2,7 +2,6 @@
 
 El proyecto fue realizado por:
 
-- Nombre Apellido 1  
-- Nombre Apellido 2  
-- Nombre Apellido 3  
-- Nombre Apellido 4  
+- Hugo Muñoz Rodríguez - A01736149
+- Rogelio Hernández Cortés - A01735819
+- Hedguhar Domínguez González - A01730640
